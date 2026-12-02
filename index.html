@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parcel Toppers | Bussen en chauffeurs voor uw ritten</title>
+<meta name="description" content="Route valt uit, volume piekt of het moet vandaag nog? Parcel Toppers rijdt pakketroutes, koeriersritten en spoed. 85% elektrisch, door heel Nederland.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjMgNDIzIj48ZyBmaWxsPSIjQjg4OTVBIj48cGF0aCBkPSJNMzM2Ljk0LDU5Ljk3Yy0yLjYsLjY4LTUuMjYsMS40Mi03Ljk4LDIuMTYtLjkzLC4yNS0xLjc5LC40OS0yLjcyLC43NC0zLjM0LC45My02LjY4LDEuODUtMTAuMiwyLjc4LTIuMjksLjYyLTQuNjQsMS4yNC02Ljk5LDEuOTItMi4wNCwuNTYtNC4xNCwxLjExLTYuMjQsMS43My0xLjMsLjM3LTIuNiwuNjgtMy44OSwxLjA1LTQyLjcyLDExLjYyLTk3LjkzLDI2LjcxLTE2OS40LDQ2LjE4bC0zMS45Niw3OC4wOCw5OS42Ni0yNy41MS03NC4xMywxNzAuNTctMTkuMzUsNDQuNTEtLjI1LC42MiwuOTMtLjI1LDM5Ljg4LTEyLjA2czEwLjU3LTMuMjEsMTAuNTctMy4yMWwyNS40MS03LjY3LDE2Ljk0LTUuMTMsOTQuNDctMjEwLjUxLDYyLjQ0LTE4LjU1LDQ2Ljc0LTEzLjkxLDQzLjU5LTgwLjg3LTEwMy42MiwyOC4yNWMtMS4zLC4zNy0yLjYsLjY4LTMuODksMS4wNVoiIC8+PC9nPjxnIGZpbGw9IiMzODNFNDIiPjxwYXRoIGQ9Ik00MDguNDcsMTM3LjA2bC0uMDYtLjA2LTQzLjAzLDEyLjhjNy41NCwxOC45OCwxMS43NSwzOS42OSwxMS43NSw2MS4zOSwwLDkwLjU3LTcyLjUyLDE2NC4xNC0xNjIuNjYsMTY1Ljg3bC05LjUyLDIuOTEtMTYuOTQsNS4xMy02Mi45NCwxOC45OGMyNi4zNCwxMS44MSw1NS41MiwxOC4zNiw4Ni4xOCwxOC4zNiwxMTYuNjYsMCwyMTEuMTktOTQuNTMsMjExLjE5LTIxMS4xOSwwLTI2LjE1LTQuNzYtNTEuMTktMTMuNDgtNzQuMzFsLS40OSwuMTJaIiAvPjxwYXRoIGQ9Ik00NS4yNSwyMTEuMjV2LS4wNmMwLTkxLjYyLDc0LjMxLTE2NS45MywxNjUuOTMtMTY1LjkzLDE3LjUsMCwzNC40NCwyLjcyLDUwLjI2LDcuNzlsNjYuMTUtMTguMDVDMjk0LjIyLDEyLjg2LDI1NC4yMiwwLDIxMS4xMywwLDk0LjUzLDAsMCw5NC41MywwLDIxMS4xOWMwLDY2LjA5LDMwLjM2LDEyNS4xMyw3Ny45LDE2My44M2wxLjI0LTIuNzgsLjI1LS42MiwxNy40My00MC4xMmMtMzEuNzgtMzAuMjMtNTEuNTYtNzIuODktNTEuNTYtMTIwLjI1WiIgLz48L2c+PC9zdmc+" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1E2225; --dark:#1E2225; --dark-2:#151719; --muted:#5E656A; --line:#DEDBD5; --bg-2:#F4F2EE;
+  --accent:#B8895A; --accent-dark:#8A6238; --accent-soft:#F1E7DB; --on-dark-muted:#B9BEC2; --dark-line:#33383C;
+  --groen:#4FB97E;
+  --font:"Figtree",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --display:"Archivo","Arial Black",Impact,system-ui,sans-serif;
+  --r:8px; --r-lg:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+p{margin:0}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.2;text-wrap:balance}
+h1,h2,.display{font-family:var(--display);font-stretch:112%;font-weight:850;text-transform:uppercase;line-height:1;letter-spacing:-.01em;overflow-wrap:break-word}
+h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+h2{font-size:clamp(1.6rem,3.4vw,2.4rem)}
+h3{font-size:1.1rem}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:20}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.eyebrow::before{content:"";width:22px;height:3px;background:currentColor;transform:skewX(-22deg)}
+.licht .eyebrow{color:var(--accent-dark)}
+
+/* knoppen */
+.btn{appearance:none;border:1.5px solid transparent;cursor:pointer;border-radius:var(--r);min-height:46px;padding:0 22px;font-weight:600;font-size:1rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;font-family:inherit}
+.btn-cta{background:var(--accent);color:#1A1208;font-weight:700;font-size:1.05rem;min-height:50px;padding:0 26px}
+.btn-cta:hover{background:#C99A6B}
+.btn-dark{background:var(--dark);color:#fff}
+.btn-dark:hover{background:#000}
+.btn-outline{background:transparent;border-color:currentColor;color:inherit}
+.btn-outline:hover{background:rgba(127,127,127,.12)}
+
+/* kop */
+.kop{position:sticky;top:0;z-index:9;background:var(--dark);color:#fff;border-bottom:1px solid var(--dark-line);overflow:hidden;isolation:isolate}
+.kop::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(112deg,transparent 0 58%,var(--accent) 58% 59.4%,transparent 59.4% 60.6%,rgba(184,137,90,.45) 60.6% 61.2%,transparent 61.2%)}
+.kop .wrap{display:flex;align-items:center;gap:24px;padding-block:12px}
+.kop .logo img{height:44px;width:auto}
+.kop nav{display:flex;align-items:center;gap:26px;margin-left:auto;font-size:.95rem;font-weight:500}
+.kop nav a{text-decoration:none;color:#fff;padding:8px 0;border-bottom:2px solid transparent}
+.kop nav a:hover,.kop nav a[aria-current]{border-bottom-color:var(--accent)}
+.kop-acties{display:flex;align-items:center;gap:10px}
+.kop .btn-cta{min-height:46px;font-size:1rem;padding:0 20px}
+.menu-knop{display:none;appearance:none;background:transparent;border:1.5px solid #3D4347;color:#fff;border-radius:var(--r);min-height:44px;padding:0 12px;cursor:pointer;align-items:center}
+.menu-knop svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+@media (max-width:900px){
+  .kop{overflow:visible}
+  .kop::before{display:none}
+  .menu-knop{display:inline-flex}
+  .kop-acties{margin-left:auto}
+  .kop nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;margin:0;background:var(--dark);border-bottom:1px solid var(--dark-line);padding:4px 20px 14px}
+  .kop.menu-open nav{display:flex}
+  .kop nav a{padding:14px 0;border-bottom:1px solid var(--dark-line);font-size:1.05rem}
+  .kop .logo img{height:36px}
+}
+@media (max-width:480px){.kop .btn-cta{padding:0 14px;font-size:.92rem}.kop .logo img{height:30px}}
+
+/* hero */
+.hero{position:relative;background:var(--dark);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(110% 90% at 100% 0%,#2B3034,transparent 60%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(112deg,transparent 0 54%,var(--accent) 54% 56.2%,transparent 56.2% 57.8%,rgba(184,137,90,.45) 57.8% 58.8%,transparent 58.8%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px;align-items:center;padding-block:56px 64px}
+.hero h1{color:#fff;line-height:.96}
+.hero .lead{margin-top:16px;font-size:1.1rem;color:var(--on-dark-muted);max-width:52ch}
+.usp-dark{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:.95rem;font-weight:600}
+.usp-dark span{display:inline-flex;align-items:center;gap:9px}
+.usp-dark span::before{content:"";width:8px;height:8px;background:var(--accent);transform:skewX(-22deg)}
+.usp-dark .groen::before{background:var(--groen)}
+@media (max-width:900px){
+  .hero::after{background:linear-gradient(112deg,transparent 0 86%,var(--accent) 86% 89%,transparent 89%)}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:44px 52px}
+}
+
+/* terugbelkaart */
+.kaart{background:#fff;color:var(--ink);border-radius:12px;border-top:6px solid var(--accent);padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.3);max-width:470px;width:100%;justify-self:end}
+.kaart h2{font-size:1.5rem;color:var(--ink)}
+.kaart .sub{color:var(--muted);font-size:.95rem;margin:8px 0 16px}
+@media (max-width:900px){.kaart{justify-self:stretch;max-width:none}}
+form{display:grid;gap:12px}
+form label{display:grid;gap:5px;font-size:.9rem;font-weight:600}
+form label small{font-weight:400;color:var(--muted)}
+.rij{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:480px){.rij{grid-template-columns:1fr}}
+.input{font:inherit;font-weight:500;font-size:1rem;color:var(--ink);background:var(--bg-2);border:2px solid transparent;border-radius:var(--r);min-height:48px;padding:0 13px;width:100%}
+.input:focus{outline:0;border-color:var(--accent)}
+.input::placeholder{color:#8C9296;font-weight:400}
+form .btn{width:100%;margin-top:4px}
+form .onder{color:var(--muted);font-size:.85rem;text-align:center}
+.verborgen{position:absolute;left:-9999px}
+
+/* usp-balk */
+.usps{border-bottom:1px solid var(--line)}
+.usps .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 32px;padding-block:22px}
+.usp{display:flex;gap:12px;align-items:center;font-size:.95rem;font-weight:500}
+.usp svg.i{color:var(--accent-dark);width:24px;height:24px}
+@media (max-width:900px){.usps .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* secties */
+.section{padding-block:72px}
+.section.alt{background:var(--bg-2)}
+.sec-head{margin-bottom:32px;max-width:640px}
+.sec-head p{color:var(--muted);margin-top:12px;font-size:1.05rem}
+.dark{background:var(--dark);color:#fff}
+.dark .sec-head p{color:var(--on-dark-muted)}
+
+/* diensten als blokjes */
+.diensten{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dienst{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .15s,transform .15s,border-color .15s}
+.dienst:hover{border-color:var(--dark);box-shadow:0 14px 30px rgba(30,34,37,.1);transform:translateY(-2px)}
+.dienst svg{width:30px;height:30px;stroke:var(--accent-dark);margin-bottom:6px}
+.dienst h3{font-family:var(--display);font-stretch:108%;font-weight:800;text-transform:uppercase;font-size:1.05rem;line-height:1.15}
+.dienst p{color:var(--muted);font-size:.95rem}
+.sec-foot{margin-top:28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.sec-foot p{color:var(--muted)}
+@media (max-width:960px){.diensten{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.diensten{grid-template-columns:1fr}}
+
+/* animatie in de hero */
+.rit{margin-top:26px;background:var(--dark-2);border:1px solid var(--dark-line);border-radius:var(--r-lg);overflow:hidden}
+.podium{position:relative;overflow:hidden;aspect-ratio:16/9}
+.beeld{position:absolute;inset:0;width:100%;height:100%;display:block}
+.beeld[hidden]{display:none}
+video.beeld{object-fit:cover}
+.balken{display:grid;grid-template-columns:40px repeat(4,minmax(0,1fr));column-gap:10px;align-items:center;padding:14px 16px 0}
+.rit .speler-knop{margin-top:0;width:40px;height:40px}
+.rit .hoofdstuk{padding:16px 0}
+.rit .hoofdstuk .balk{margin:0}
+.rit .hoofdstuk strong,.rit .hoofdstuk .uitleg{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rit .ondertitel{display:flex;flex-direction:column;gap:2px;margin:0;padding:2px 16px 18px;min-height:74px;color:#C9CDD0;font-size:15px;line-height:1.45}
+.rit .ondertitel strong{font-family:var(--display);font-stretch:108%;text-transform:uppercase;font-weight:800;font-size:16px;color:#fff}
+@media (max-width:599px){.podium{aspect-ratio:900/650}}
+/* de scene: lagen die schuiven zolang de bus rijdt */
+.laag.ver{animation:schuif 50s linear infinite}
+.laag.huizen{animation:schuif 8s linear infinite}
+.laag.strepen{animation:streep .8s linear infinite}
+.wiel{transform-box:fill-box;transform-origin:center;animation:draai .7s linear infinite}
+.bus{animation:deining .9s ease-in-out infinite alternate}
+.scene .rijdt{animation-play-state:paused}
+.podium[data-hoofdstuk="2"] .rijdt,.podium[data-hoofdstuk="4"] .rijdt{animation-play-state:running}
+@keyframes schuif{to{transform:translateX(-1600px)}}
+@keyframes streep{to{transform:translateX(-160px)}}
+@keyframes draai{to{transform:rotate(360deg)}}
+@keyframes deining{to{transform:translateY(-2px)}}
+
+/* per hoofdstuk een eigen decor */
+.decor{opacity:0;transition:opacity .5s ease}
+.podium[data-hoofdstuk="1"] .depot,.podium[data-hoofdstuk="3"] .deur,.podium[data-hoofdstuk="4"] .rapport{opacity:1}
+.huizen-wrap{transition:opacity .5s ease}
+.podium[data-hoofdstuk="3"] .huizen-wrap{opacity:.25}
+.podium[data-hoofdstuk="1"] .pakje{animation:band 3.2s linear infinite;animation-delay:calc(var(--v) * -.8s)}
+@keyframes band{0%{transform:translateX(0);opacity:0}8%{opacity:1}100%{transform:translateX(330px);opacity:1}}
+.podium[data-hoofdstuk="3"] .bezorger{animation:lopen 3.5s ease-in-out infinite}
+@keyframes lopen{0%{transform:translateX(0);opacity:0}8%{opacity:1}50%,90%{transform:translateX(-118px);opacity:1}100%{transform:translateX(-118px);opacity:0}}
+.vink{transform-box:fill-box;transform-origin:center;transform:scale(0)}
+.podium[data-hoofdstuk="3"] .vink{animation:plop 3.5s ease-out infinite}
+@keyframes plop{0%,55%{transform:scale(0);opacity:1}62%{transform:scale(1.2)}68%,92%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}
+.regel{opacity:0}
+.podium[data-hoofdstuk="4"] .regel{animation:verschijn .4s ease-out both;animation-delay:calc(.7s + var(--v) * 1.1s)}
+@keyframes verschijn{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+
+
+/* hoofdstukken onder de video */
+.hoofdstukken .wrap{display:grid;grid-template-columns:48px repeat(4,minmax(0,1fr));column-gap:28px;align-items:start}
+.speler-knop{margin-top:20px;width:48px;height:48px;border-radius:50%;border:2px solid #6B7277;background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
+.speler-knop:hover{border-color:#fff}
+.speler-knop svg{width:18px;height:18px;fill:currentColor}
+.speler-knop .speel{display:none}
+.rit.gepauzeerd .speler-knop .speel{display:block}
+.rit.gepauzeerd .speler-knop .pauze{display:none}
+.hoofdstuk{position:relative;appearance:none;background:none;border:0;padding:0 0 28px;margin:0;font:inherit;color:#AEB4B8;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.hoofdstuk .balk{display:block;height:4px;background:#464C51;margin-bottom:16px;overflow:hidden}
+.hoofdstuk .balk span{display:block;height:100%;background:var(--accent);transform:scaleX(0);transform-origin:left}
+.hoofdstuk.klaar .balk span{transform:scaleX(1)}
+.hoofdstuk.actief .balk span{animation:vul 7s linear forwards}
+@keyframes vul{to{transform:scaleX(1)}}
+.hoofdstuk strong{font-family:var(--display);font-stretch:108%;text-transform:uppercase;font-weight:800;font-size:17px;line-height:1.2}
+.hoofdstuk .nr{color:var(--accent)}
+.hoofdstuk .uitleg{font-size:15px;line-height:1.45}
+.hoofdstuk.actief,.hoofdstuk:hover{color:#fff}
+.hoofdstuk.actief .uitleg{color:#D5D8DA}
+.ondertitel{display:none}
+.rit.gepauzeerd .scene *,.rit.gepauzeerd .balk span,.rit.buiten-beeld .scene *,.rit.buiten-beeld .balk span{animation-play-state:paused!important}
+
+
+@media (prefers-reduced-motion:reduce){
+  .scene *,.hoofdstuk .balk span{animation:none!important}
+  .hoofdstuk.actief .balk span{transform:scaleX(1)}
+  .regel{opacity:1}
+  .vink{transform:scale(1)}
+  .speler-knop{visibility:hidden}
+}
+
+
+
+/* wagenpark */
+.wagenpark .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.wagenpark p.lead{color:var(--muted);font-size:1.1rem;margin-top:14px;max-width:40ch}
+.getal{font-family:var(--display);font-stretch:118%;font-weight:900;font-size:clamp(4rem,10vw,7rem);line-height:.9;color:var(--ink)}
+.getal span{color:var(--accent)}
+.verdeling{display:flex;gap:4px;height:14px;margin:18px 0 6px}
+.verdeling span{border-radius:3px;background:var(--groen)}
+.verdeling .e{flex:85}
+.verdeling .d{flex:15;background:var(--dark)}
+.inzet{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+.inzet li{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.inzet li::before{content:"";width:10px;height:10px;flex:none;background:var(--groen);transform:skewX(-22deg)}
+.inzet li.diesel::before{background:var(--dark)}
+.inzet strong{font-weight:700}
+.inzet span{color:var(--muted)}
+@media (max-width:860px){.wagenpark .wrap{grid-template-columns:1fr;gap:28px}}
+
+/* waar u op kunt rekenen */
+.reken .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px}
+.punten{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.punten li{border:1px solid var(--dark-line);border-radius:var(--r-lg);padding:20px;display:flex;flex-direction:column;gap:6px;background:rgba(255,255,255,.03)}
+.punten strong{font-family:var(--display);font-stretch:108%;text-transform:uppercase;font-weight:800;font-size:1rem;line-height:1.2}
+.punten strong::before{content:"";display:block;width:22px;height:3px;background:var(--accent);transform:skewX(-22deg);margin-bottom:12px}
+.punten span{color:var(--on-dark-muted);font-size:.95rem}
+@media (max-width:860px){.reken .wrap{grid-template-columns:1fr;gap:32px}}
+@media (max-width:520px){.punten{grid-template-columns:1fr}}
+
+/* keuze onderaan */
+.kies{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.kies article{border-radius:var(--r-lg);padding:36px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:var(--dark);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.kies article::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(112deg,transparent 0 78%,var(--accent) 78% 80%,transparent 80%)}
+.kies article.licht{background:var(--accent-soft);color:var(--ink)}
+.kies article.licht::after{background:linear-gradient(112deg,transparent 0 78%,rgba(184,137,90,.5) 78% 80%,transparent 80%)}
+.kies h2{font-size:clamp(1.5rem,2.6vw,2rem)}
+.kies p{opacity:.85;margin-bottom:8px;max-width:36ch}
+@media (max-width:860px){.kies{grid-template-columns:1fr}.kies article{padding:26px}}
+
+/* losse pagina's */
+.blad[hidden]{display:none}
+.phead{background:var(--dark);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.phead::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(112deg,transparent 0 70%,var(--accent) 70% 72%,transparent 72% 73.6%,rgba(184,137,90,.45) 73.6% 74.6%,transparent 74.6%),radial-gradient(120% 90% at 100% 0%,#2B3034,transparent 60%)}
+.phead .wrap{padding-block:52px 56px;display:grid;gap:14px}
+.phead h1{font-size:clamp(2rem,4.4vw,3.2rem);color:#fff}
+.phead .lead{color:var(--on-dark-muted);font-size:1.1rem;max-width:52ch}
+@media (max-width:700px){.phead::before{background:linear-gradient(112deg,transparent 0 84%,var(--accent) 84% 87%,transparent 87%)}}
+.blad-inhoud .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.blad-inhoud .kaart{justify-self:stretch;max-width:none;box-shadow:0 14px 40px rgba(30,34,37,.12)}
+.zijkant h2{font-size:1.4rem;margin-bottom:18px}
+.vervolg{list-style:none;margin:0;padding:0;counter-reset:stap}
+.vervolg li{counter-increment:stap;display:grid;grid-template-columns:52px 1fr;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.vervolg li::before{content:"0" counter(stap);font-family:var(--display);font-stretch:118%;font-weight:900;font-size:1.6rem;color:var(--accent)}
+.eisen{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.eisen li{display:flex;gap:12px;align-items:baseline}
+.eisen li::before{content:"";width:10px;height:10px;flex:none;background:var(--accent);transform:skewX(-22deg)}
+.zij-noot{color:var(--muted);margin-top:20px;font-size:.95rem}
+@media (max-width:860px){.blad-inhoud .wrap{grid-template-columns:1fr;gap:36px}.blad-inhoud .zijkant{order:2}}
+
+/* voet */
+footer{background:var(--dark-2);color:var(--on-dark-muted);padding-block:48px;font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+footer img{height:44px;width:auto}
+footer nav{display:flex;gap:26px;flex-wrap:wrap}
+footer a{color:var(--on-dark-muted);text-decoration:none}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+
+<header class="kop">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Parcel Toppers, naar de homepage"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzc0LjAwIDQyMi40NCI+Cjx0aXRsZT5QYXJjZWwgVG9wcGVyczwvdGl0bGU+CjxnIGZpbGw9IiNCODg5NUEiPjxwYXRoIGQ9Ik0zMzYuOTQsNTkuOTdjLTIuNiwuNjgtNS4yNiwxLjQyLTcuOTgsMi4xNi0uOTMsLjI1LTEuNzksLjQ5LTIuNzIsLjc0LTMuMzQsLjkzLTYuNjgsMS44NS0xMC4yLDIuNzgtMi4yOSwuNjItNC42NCwxLjI0LTYuOTksMS45Mi0yLjA0LC41Ni00LjE0LDEuMTEtNi4yNCwxLjczLTEuMywuMzctMi42LC42OC0zLjg5LDEuMDUtNDIuNzIsMTEuNjItOTcuOTMsMjYuNzEtMTY5LjQsNDYuMThsLTMxLjk2LDc4LjA4LDk5LjY2LTI3LjUxLTc0LjEzLDE3MC41Ny0xOS4zNSw0NC41MS0uMjUsLjYyLC45My0uMjUsMzkuODgtMTIuMDZzMTAuNTctMy4yMSwxMC41Ny0zLjIxbDI1LjQxLTcuNjcsMTYuOTQtNS4xMyw5NC40Ny0yMTAuNTEsNjIuNDQtMTguNTUsNDYuNzQtMTMuOTEsNDMuNTktODAuODctMTAzLjYyLDI4LjI1Yy0xLjMsLjM3LTIuNiwuNjgtMy44OSwxLjA1WiIgLz48L2c+PGcgZmlsbD0iI0ZGRkZGRiI+PHBhdGggZD0iTTQwOC40NywxMzcuMDZsLS4wNi0uMDYtNDMuMDMsMTIuOGM3LjU0LDE4Ljk4LDExLjc1LDM5LjY5LDExLjc1LDYxLjM5LDAsOTAuNTctNzIuNTIsMTY0LjE0LTE2Mi42NiwxNjUuODdsLTkuNTIsMi45MS0xNi45NCw1LjEzLTYyLjk0LDE4Ljk4YzI2LjM0LDExLjgxLDU1LjUyLDE4LjM2LDg2LjE4LDE4LjM2LDExNi42NiwwLDIxMS4xOS05NC41MywyMTEuMTktMjExLjE5LDAtMjYuMTUtNC43Ni01MS4xOS0xMy40OC03NC4zMWwtLjQ5LC4xMloiIC8+PHBhdGggZD0iTTQ1LjI1LDIxMS4yNXYtLjA2YzAtOTEuNjIsNzQuMzEtMTY1LjkzLDE2NS45My0xNjUuOTMsMTcuNSwwLDM0LjQ0LDIuNzIsNTAuMjYsNy43OWw2Ni4xNS0xOC4wNUMyOTQuMjIsMTIuODYsMjU0LjIyLDAsMjExLjEzLDAsOTQuNTMsMCwwLDk0LjUzLDAsMjExLjE5YzAsNjYuMDksMzAuMzYsMTI1LjEzLDc3LjksMTYzLjgzbDEuMjQtMi43OCwuMjUtLjYyLDE3LjQzLTQwLjEyYy0zMS43OC0zMC4yMy01MS41Ni03Mi44OS01MS41Ni0xMjAuMjVaIiAvPjwvZz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTYzNS4wMCwwKSIgZmlsbD0iI0I4ODk1QSI+PHBhdGggZD0iTTExMjguMDksMjE0LjcxaDM1LjE4bDYuNDctMzIuNTJoMjQuODFjMTIuNTUsMCwyMy40My0yLjEsMzIuNy02LjM3LDkuMjEtNC4yNywxNi4zOC0xMC4zMiwyMS4zMy0xOC4xMSw1LjAxLTcuODUsNy40OC0xNi45NCw3LjQ4LTI3LjM5LDAtMTIuNjctNC4zOS0yMi41LTEzLjE3LTI5LjQ5LTguNzgtNi45OS0yMS4yMS0xMC41MS0zNy4zNC0xMC41MWgtNTIuNjFsLTI0LjkxLDEyNC40NSwuMDYtLjA2Wm04Ny4yMy05Mi45MmMzLjQsMi40Nyw1LjEzLDYuMzcsNS4xMywxMS41NiwwLDYuNzQtMi4xNiwxMS45OS02LjQzLDE1LjY0LTQuMjcsMy42NS0xMC4yLDUuNS0xNy45Myw1LjVoLTIwLjg3bDcuMjgtMzYuNDFoMTguNDJjNi4xOCwwLDEwLjk0LDEuMjQsMTQuNCwzLjcxWiIgLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwNi4wMCwwKSIgZmlsbD0iI0I4ODk1QSI+PHBvbHlnb24gcG9pbnRzPSI4MjkuNjEgOTAuMzIgNzk0LjkzIDkwLjMyIDcxNS4xMSAyMTQuNzcgNzE1LjE3IDIxNC43NyA3NTIuMzMgMjE0Ljc3IDc2Ni42OSAxOTAuNiA3ODIuMTIgMTY0LjY0IDc4Mi4xMiAxNjQuNjQgODA2LjA0IDEyNC4zOCA4MTkuNjggMTkwLjYgODI0LjY2IDIxNC43NyA4NTkuNjYgMjE0Ljc3IDgyOS42MSA5MC4zMiIgLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTY1LjAwLDApIiBmaWxsPSIjQjg4OTVBIj48cGF0aCBkPSJNNTk4LjU4LDIxNC44NGgzNS4xOGw2LjU4LTMzLjA4aDE3LjY5bDE4LjUxLDMzLjAxaDM2Ljc4bC0yMS4xNy0zNy4yMmMxLjkyLS42NywzLjgtMS40LDUuNTktMi4yMyw5LjIxLTQuMjcsMTYuMzgtMTAuMjYsMjEuMzktMTguMDUsNS4wMS03LjczLDcuNTQtMTYuODIsNy41NC0yNy4yNiwwLTEyLjQ5LTQuMzMtMjIuMTktMTMuMDQtMjkuMTgtOC42Ni02Ljk5LTIxLjAyLTEwLjUxLTM3LjAzLTEwLjUxaC01My4xN2wtMjQuOTEsMTI0LjQ1LC4wNiwuMDZabTg3LjQyLTkzLjA0YzMuNCwyLjQ3LDUuMTMsNi4zNyw1LjEzLDExLjU2LDAsNi43NC0yLjE2LDExLjk5LTYuNDMsMTUuNjQtNC4yNywzLjY1LTEwLjI2LDUuNS0xOC4xMSw1LjVoLTIwLjgzbDcuMzctMzYuNDFoMTguNDdjNi4xOCwwLDEwLjk0LDEuMjQsMTQuNCwzLjcxWiIgLz48L2c+PG1hc2sgaWQ9ImNtYXNrIiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4PSIxMjAwIiB5PSIwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCI+PHJlY3QgeD0iMTIwMCIgeT0iMCIgd2lkdGg9IjYwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNmZmYiLz48cG9seWdvbiBwb2ludHM9IjEzMTYuMCwxNTIuNSAxNjM3LjIsLTY1LjkgMTU1MC44LDM3MC45IiBmaWxsPSIjMDAwIi8+PC9tYXNrPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0zNjYuMDAsMCkiIGZpbGw9IiNCODg5NUEiPjxnIG1hc2s9InVybCgjY21hc2spIj48cGF0aCBkPSJNMTM3NS4wOCw5NC45Yy05LjI3LTQuNy0yMC4yOC03LjA1LTMzLjA4LTcuMDUtMTEuMzgsMC0yMS44MiwxLjg1LTMxLjM0LDUuNS05LjUyLDMuNzEtMTcuNzQsOC45LTI0LjYxLDE1LjU4LTYuODYsNi42OC0xMi4yNCwxNC41OS0xNi4wMSwyMy42Mi0zLjc3LDkuMDMtNS42OSwxOS4xNy01LjY5LDI5LjkyczIuNDcsMjAuMjgsNy40OCwyOC40NGM0Ljk1LDguMTYsMTIuMDYsMTQuNTksMjEuMzMsMTkuMjksOS4yNyw0LjcsMjAuMjgsNy4wNSwzMy4wOCw3LjA1LDExLjM4LDAsMjEuODItMS43OSwzMS4zNC01LjUsOS41Mi0zLjcxLDE3Ljc0LTguOSwyNC42MS0xNS41OHMxMi4yNC0xNC41MywxNi4wMS0yMy42MmMzLjc3LTkuMDMsNS42OS0xOS4xNyw1LjY5LTI5Ljkycy0yLjQ3LTIwLjI4LTcuNDgtMjguNDRjLTQuOTUtOC4xNi0xMi4wNi0xNC41OS0yMS4zMy0xOS4yOVptLTkuNCw2Ni4zNGMtMS43OSw1LjI2LTQuMzMsOS44OS03LjczLDEzLjk3LTMuMzQsNC4wOC03LjQyLDcuMy0xMi4yNCw5LjUyLTQuODIsMi4yOS0xMC4yNiwzLjQtMTYuNDUsMy40bC0uMDYtLjA2Yy02LjI0LDAtMTEuNTYtMS4xNy0xNS44OS0zLjQ2LTQuMzMtMi4yOS03LjY3LTUuNTYtOS45NS05Ljc3LTIuMjktNC4yLTMuNDYtOS4wMy0zLjQ2LTE0LjQ3LDAtNS44MSwuODctMTEuMzEsMi42Ni0xNi41MSwxLjc5LTUuMjYsNC4zMy05Ljg5LDcuNzMtMTMuOTcsMy40LTQuMDgsNy40OC03LjMsMTIuMzYtOS41Miw0Ljg4LTIuMjksMTAuMTQtMy40LDE2LjM4LTMuNHMxMS41NiwxLjE3LDE1Ljg5LDMuNDZjNC4zMywyLjM1LDcuNjcsNS41Niw5Ljk1LDkuNzEsMi4yOSw0LjE0LDMuNDYsOC43OCwzLjQ2LDE0LjU5cy0uODcsMTEuMzEtMi42NiwxNi41MVoiIC8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNC4wMCwtMTczLjA1KSIgZmlsbD0iI0I4ODk1QSI+PHBvbHlnb24gcG9pbnRzPSIxMTIyLjQxIDI5MC41NyAxMTI3LjkxIDI2My4zNyAxMDMwLjQ3IDI2My4zNyAxMDA1LjU2IDM4Ny44MiAxMTA1LjI4IDM4Ny44MiAxMTEwLjk3IDM2MC42MiAxMDQ1LjgxIDM2MC42MiAxMDUwLjMgMzM3Ljg3IDEwNTUuNTEgMzExLjUzIDEwNTkuNjUgMjkwLjU3IDExMjIuNDEgMjkwLjU3IiAvPjxwb2x5Z29uIHBvaW50cz0iMTEwOS4yNCAzMzcuODcgMTExNC4zNyAzMTEuNTMgMTA3My4xIDMxMS41MyAxMDY3LjkgMzM3Ljg3IDExMDkuMjQgMzM3Ljg3IiAvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzguMDAsLTE3My4wNSkiIGZpbGw9IiNCODg5NUEiPjxwb2x5Z29uIHBvaW50cz0iMTAzMC40NyAyNjMuMzcgMTA2NS4wMiAyNjMuMzcgMTA0NS44MSAzNjAuNjIgMTExMC45NyAzNjAuNjIgMTEwNS4yOCAzODcuODIgMTAwNS41NiAzODcuODIiIC8+PC9nPgo8ZyBmaWxsPSIjRkZGRkZGIj48cG9seWdvbiBwb2ludHM9IjYxMC4yNiAyNjMuMzcgNDk4Ljc5IDI2My4zNyA0OTMuMSAyOTEuMjUgNTMxLjMxIDI5MS4yNSA1MTEuOTYgMzg3Ljc2IDUxMi4wMiAzODcuNzYgNTQ3LjIgMzg3Ljc2IDU2Ni41NSAyOTEuMjUgNjA0LjU3IDI5MS4yNSA2MTAuMjYgMjYzLjM3IiAvPjxwYXRoIGQ9Ik03MTIuNzYsMjY3Ljk0Yy05LjI3LTQuNy0yMC4yOC03LjA1LTMzLjA4LTcuMDUtMTEuMzgsMC0yMS44MiwxLjg1LTMxLjM0LDUuNS05LjUyLDMuNzEtMTcuNzQsOC45LTI0LjYxLDE1LjU4LTYuODYsNi42OC0xMi4yNCwxNC41My0xNi4wMSwyMy42Mi0zLjc3LDkuMDMtNS42OSwxOS4xNy01LjY5LDI5LjkyczIuNDcsMjAuMjgsNy40OCwyOC40NGM0Ljk1LDguMTYsMTIuMDYsMTQuNTksMjEuMzMsMTkuMjksOS4yNyw0LjcsMjAuMjgsNy4wNSwzMy4wOCw3LjA1LDExLjM4LDAsMjEuODItMS44NSwzMS4zNC01LjUsOS41Mi0zLjcxLDE3Ljc0LTguOSwyNC42MS0xNS41OCw2Ljg2LTYuNjgsMTIuMjQtMTQuNTksMTYuMDEtMjMuNjIsMy43Ny05LjAzLDUuNjktMTkuMTcsNS42OS0yOS45MnMtMi41My0yMC4yOC03LjQ4LTI4LjQ0LTEyLjA2LTE0LjU5LTIxLjMzLTE5LjI5Wm0tOS40LDY2LjM0Yy0xLjc5LDUuMjYtNC4zMyw5Ljg5LTcuNzMsMTMuOTctMy4zNCw0LjA4LTcuNDIsNy4zLTEyLjI0LDkuNTItNC44MiwyLjI5LTEwLjI2LDMuNC0xNi40NSwzLjRsLS4wNi0uMDZjLTYuMjQsMC0xMS41Ni0xLjE3LTE1Ljg5LTMuNDYtNC4zMy0yLjI5LTcuNjctNS41Ni05Ljk1LTkuNzctMi4yOS00LjItMy40Ni05LjAzLTMuNDYtMTQuNDcsMC01LjgxLC44Ny0xMS4zMSwyLjY2LTE2LjUxLDEuNzktNS4yNSw0LjMzLTkuODksNy43My0xMy45NywzLjQtNC4wOCw3LjQ4LTcuMywxMi4zNi05LjUyLDQuODgtMi4yOSwxMC4xNC0zLjQsMTYuMzgtMy40czExLjU2LDEuMTcsMTUuODksMy40NmM0LjMzLDIuMzUsNy42Nyw1LjU2LDkuOTUsOS43MSwyLjI5LDQuMTQsMy40Niw4Ljc4LDMuNDYsMTQuNTlzLS44NywxMS4zMS0yLjY2LDE2LjUxWiIgLz48cGF0aCBkPSJNODYyLjAxLDI3My44MmMtOC43OC02Ljk5LTIxLjIxLTEwLjUxLTM3LjM0LTEwLjUxaC01Mi42MWwtMjQuOTEsMTI0LjQ1LC4wNi0uMDZoMzUuMThsNi40Ny0zMi41MmgyNC44MWMxMi41NSwwLDIzLjQzLTIuMSwzMi43LTYuMzcsOS4yMS00LjI3LDE2LjMyLTEwLjMyLDIxLjMzLTE4LjExLDUuMDEtNy44NSw3LjQ4LTE2Ljk0LDcuNDgtMjcuMzksMC0xMi42Ny00LjM5LTIyLjUtMTMuMTctMjkuNDlabS0yOC44Nyw0OC4xNmMtNC4yNywzLjY1LTEwLjIsNS41LTE3LjkzLDUuNWgtMjAuODdsNy4yOC0zNi40MWgxOC40MmM2LjE4LDAsMTAuOTQsMS4yNCwxNC40LDMuNzEsMy40LDIuNDcsNS4xMyw2LjM3LDUuMTMsMTEuNTYsMCw2Ljc0LTIuMTYsMTEuOTktNi40MywxNS42NFoiIC8+PHBhdGggZD0iTTk5MS4yMiwyNzMuODJjLTguNzgtNi45OS0yMS4yMS0xMC41MS0zNy4zNC0xMC41MWgtNTIuNjFsLTI0LjkxLDEyNC40NSwuMDYtLjA2aDM1LjE4bDYuNDctMzIuNTJoMjQuODFjMTIuNTUsMCwyMy40My0yLjEsMzIuNy02LjM3LDkuMjEtNC4yNywxNi4zMi0xMC4zMiwyMS4zMy0xOC4xMSw1LjAxLTcuODUsNy40OC0xNi45NCw3LjQ4LTI3LjM5LDAtMTIuNjctNC4zOS0yMi41LTEzLjE3LTI5LjQ5Wm0tMjguODcsNDguMTZjLTQuMjcsMy42NS0xMC4yLDUuNS0xNy45Myw1LjVoLTIwLjg3bDcuMjgtMzYuNDFoMTguNDJjNi4xOCwwLDEwLjk0LDEuMjQsMTQuNCwzLjcxLDMuNCwyLjQ3LDUuMTMsNi4zNyw1LjEzLDExLjU2LDAsNi43NC0yLjE2LDExLjk5LTYuNDMsMTUuNjRaIiAvPjxwb2x5Z29uIHBvaW50cz0iMTEyMi40MSAyOTAuNTcgMTEyNy45MSAyNjMuMzcgMTAzMC40NyAyNjMuMzcgMTAwNS41NiAzODcuODIgMTEwNS4yOCAzODcuODIgMTExMC45NyAzNjAuNjIgMTA0NS44MSAzNjAuNjIgMTA1MC4zIDMzNy44NyAxMDU1LjUxIDMxMS41MyAxMDU5LjY1IDI5MC41NyAxMTIyLjQxIDI5MC41NyIgLz48cG9seWdvbiBwb2ludHM9IjExMDkuMjQgMzM3Ljg3IDExMTQuMzcgMzExLjUzIDEwNzMuMSAzMTEuNTMgMTA2Ny45IDMzNy44NyAxMTA5LjI0IDMzNy44NyIgLz48cGF0aCBkPSJNMTI0NS42MiwzMzAuMjZjNS4wMS03LjczLDcuNTQtMTYuODIsNy41NC0yNy4yNiwwLTEyLjQ5LTQuMzMtMjIuMTktMTMuMDQtMjkuMTgtOC42Ni02Ljk5LTIxLjAyLTEwLjUxLTM3LjAzLTEwLjUxaC01My4xN2wtMjQuOTEsMTI0LjQ1LC4wNiwuMDZoMzUuMThsNi41OC0zMy4wOGgxNy42OWwxOC41MSwzMy4wMWgzNi43OGwtMjEuMTctMzcuMjJjMS45Mi0uNjcsMy44LTEuNCw1LjU5LTIuMjMsOS4yMS00LjI3LDE2LjM4LTEwLjI2LDIxLjM5LTE4LjA1Wm0tMzMuMTQtMzUuNDljMy40LDIuNDcsNS4xMyw2LjM3LDUuMTMsMTEuNTYsMCw2Ljc0LTIuMTYsMTEuOTktNi40MywxNS42NC00LjI3LDMuNjUtMTAuMjYsNS41LTE4LjExLDUuNWgtMjAuODNsNy4zNy0zNi40MWgxOC40N2M2LjE4LDAsMTAuOTQsMS4yNCwxNC40LDMuNzFaIiAvPjxwYXRoIGQ9Ik0xMzEyLjY0LDI4OS44OWMzLjQtMS4wNSw3LjQyLTEuNjEsMTIuMTgtMS42MSw2LjE4LDAsMTIuMTgsLjgsMTguMDUsMi40MSw1Ljg3LDEuNjEsMTEuMTksMy45NiwxNi4wNyw3LjA1bDEyLjgtMjYuMTVjLTUuNTYtMy40Ni0xMi4xOC02LjA2LTE5LjkxLTcuOTEtNy42Ny0xLjg1LTE1Ljk1LTIuNzgtMjQuODUtMi43OC0xMi4xOCwwLTIyLjc1LDEuODUtMzEuNzIsNS41LTguOTYsMy42NS0xNS44Myw4Ljg0LTIwLjcxLDE1LjQ2cy03LjMsMTQuNC03LjMsMjMuNDNjMCw1LjU2LDEuMTEsMTAuMjYsMy4yOCwxNC4wMywyLjE2LDMuNzcsNS4wNyw2LjkyLDguNTksOS4zNCwzLjUyLDIuNDcsNy40OCw0LjQ1LDExLjgxLDYuMDYsNC4zMywxLjYxLDguNjYsMi45NywxMi45OCw0LjA4LDQuMzMsMS4xMSw4LjI4LDIuMjMsMTEuODEsMy4yOCwzLjUyLDEuMDUsNi40MywyLjM1LDguNTksMy44MywyLjE2LDEuNDgsMy4yOCwzLjQ2LDMuMjgsNS45NCwwLDIuMjktLjgsNC4yLTIuNDcsNS44Ny0xLjY3LDEuNjctNC4wOCwyLjk3LTcuMywzLjgzLTMuMjEsLjkzLTYuOCwxLjM2LTExLjU2LDEuMzZzLTkuNDYtLjQ5LTE0LjIyLTEuNDJjLTQuNzYtLjk5LTkuNC0yLjM1LTEzLjk3LTQuMnMtOC45Ni00LjA4LTEzLjIzLTYuNjhsLTEzLjg1LDI2LjM0YzMuNzcsMi41Myw4LjM1LDQuODIsMTMuNjYsNi44Niw1LjM4LDIuMSwxMS4zMSwzLjcxLDE3LjgxLDQuODIsNi41NSwxLjExLDEzLjM1LDEuNjcsMjAuNDYsMS42N3YtLjA2YzEyLjI0LDAsMjIuODEtMS44NSwzMS44NC01LjUsOC45Ni0zLjY1LDE1Ljg5LTguODQsMjAuNzctMTUuNDYsNC44OC02LjY4LDcuMy0xNC40LDcuMy0yMy4zMSwwLTUuNDQtMS4wNS0xMC4wMi0zLjIxLTEzLjY2cy01LjA3LTYuNzQtOC43Mi05LjE1Yy0zLjcxLTIuNDEtNy42Ny00LjM5LTExLjkzLTUuODctNC4yNy0xLjQ4LTguNTMtMi43OC0xMi44Ni0zLjg5LTQuMzMtMS4xMS04LjM1LTIuMjMtMTEuOTMtMy4yOC0zLjU5LTEuMDUtNi40OS0yLjM1LTguNTktMy44OS0yLjE2LTEuNTUtMy4yMS0zLjUyLTMuMjEtNS44NywwLTIuMjMsLjg3LTQuMjcsMi42LTYuMTIsMS43My0xLjc5LDQuMjctMy4yOCw3LjY3LTQuMzNaIiAvPjwvZz4KPC9zdmc+" alt="Parcel Toppers" width="173" height="53"></a>
+    <nav id="menu" aria-label="Hoofdmenu">
+      <a href="#diensten">Diensten</a>
+      <a href="#opdrachtgevers">Voor opdrachtgevers</a>
+      <a href="#werken">Werken als chauffeur</a>
+    </nav>
+    <div class="kop-acties">
+      <a class="btn btn-cta" href="#opdrachtgevers">Bel mij terug</a>
+      <button type="button" class="menu-knop" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="inhoud">
+
+<div class="blad" id="home">
+
+<section class="hero" id="top" aria-labelledby="hero-titel">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Pakketten · koeriers · spoed</span>
+      <h1 id="hero-titel">Geen gaten in uw <em>planning.</em></h1>
+      <p class="lead">Bussen en chauffeurs voor pakketroutes, koeriersritten en spoed. Door heel Nederland, vanuit Almere.</p>
+      <div class="rit">
+  <div class="podium" data-hoofdstuk="1">
+    <video class="beeld" muted loop playsinline preload="none" hidden></video>
+    <svg class="beeld scene" viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="lucht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26292C"/><stop offset=".85" stop-color="#454C52"/></linearGradient>
+        <linearGradient id="lichtbundel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE9C4" stop-opacity=".32"/><stop offset="1" stop-color="#FFE9C4" stop-opacity="0"/></linearGradient>
+        <g id="pt-icoon"><path fill="#B8895A" d="M336.94,59.97c-2.6,.68-5.26,1.42-7.98,2.16-.93,.25-1.79,.49-2.72,.74-3.34,.93-6.68,1.85-10.2,2.78-2.29,.62-4.64,1.24-6.99,1.92-2.04,.56-4.14,1.11-6.24,1.73-1.3,.37-2.6,.68-3.89,1.05-42.72,11.62-97.93,26.71-169.4,46.18l-31.96,78.08,99.66-27.51-74.13,170.57-19.35,44.51-.25,.62,.93-.25,39.88-12.06s10.57-3.21,10.57-3.21l25.41-7.67,16.94-5.13,94.47-210.51,62.44-18.55,46.74-13.91,43.59-80.87-103.62,28.25c-1.3,.37-2.6,.68-3.89,1.05Z"/><g fill="#383E42"><path d="M408.47,137.06l-.06-.06-43.03,12.8c7.54,18.98,11.75,39.69,11.75,61.39,0,90.57-72.52,164.14-162.66,165.87l-9.52,2.91-16.94,5.13-62.94,18.98c26.34,11.81,55.52,18.36,86.18,18.36,116.66,0,211.19-94.53,211.19-211.19,0-26.15-4.76-51.19-13.48-74.31l-.49,.12Z"/><path d="M45.25,211.25v-.06c0-91.62,74.31-165.93,165.93-165.93,17.5,0,34.44,2.72,50.26,7.79l66.15-18.05C294.22,12.86,254.22,0,211.13,0,94.53,0,0,94.53,0,211.19c0,66.09,30.36,125.13,77.9,163.83l1.24-2.78,.25-.62,17.43-40.12c-31.78-30.23-51.56-72.89-51.56-120.25Z"/></g></g>
+        <g id="huis-a"><path d="M0 0V-168L100-246L200-168V0Z" fill="#2A2E32"/><rect x="30" y="-88" width="42" height="88" fill="#1C1E21"/><rect x="110" y="-128" width="60" height="50" fill="#D9B58C" opacity=".8"/><rect x="84" y="-200" width="32" height="30" fill="#3A4046"/></g>
+        <g id="huis-b"><path d="M0 0V-214H200V0Z" fill="#25282B"/><rect x="150" y="-236" width="22" height="22" fill="#25282B"/><rect x="128" y="-88" width="42" height="88" fill="#17191B"/><rect x="28" y="-128" width="60" height="50" fill="#33383D"/><rect x="28" y="-196" width="44" height="42" fill="#D9B58C" opacity=".65"/><rect x="128" y="-196" width="44" height="42" fill="#33383D"/></g>
+        <g id="huis-c"><path d="M0 0V-176H28V-200H56V-224H144V-200H172V-176H200V0Z" fill="#2E3237"/><rect x="80" y="-88" width="42" height="88" fill="#1C1E21"/><rect x="28" y="-150" width="46" height="46" fill="#D9B58C" opacity=".75"/><rect x="128" y="-150" width="46" height="46" fill="#3A4046"/><rect x="84" y="-204" width="32" height="30" fill="#D9B58C" opacity=".45"/></g>
+        <g id="lantaarn"><rect x="-3" y="-150" width="6" height="150" fill="#565D63"/><circle cy="-154" r="30" fill="#FFE9C4" opacity=".1"/><circle cy="-154" r="9" fill="#FFE9C4"/></g>
+        <g id="tegel-ver" fill="#363C41"><rect x="0" y="544" width="140" height="220"/><rect x="150" y="464" width="90" height="300"/><rect x="250" y="584" width="160" height="180"/><rect x="430" y="504" width="110" height="260"/><rect x="550" y="614" width="200" height="150"/><rect x="760" y="434" width="120" height="330"/><rect x="890" y="554" width="150" height="210"/><rect x="1050" y="484" width="90" height="280"/><rect x="1150" y="594" width="180" height="170"/><rect x="1340" y="524" width="110" height="240"/><rect x="1460" y="574" width="140" height="190"/></g>
+        <g id="tegel-huizen"><use href="#huis-a" x="0" y="764"/><use href="#huis-b" x="200" y="764"/><use href="#huis-c" x="400" y="764"/><use href="#huis-a" x="600" y="764"/><use href="#huis-c" x="800" y="764"/><use href="#huis-b" x="1000" y="764"/><use href="#huis-a" x="1200" y="764"/><use href="#huis-b" x="1400" y="764"/><use href="#lantaarn" x="400" y="764"/><use href="#lantaarn" x="1200" y="764"/></g>
+      </defs>
+      <rect width="1600" height="900" fill="url(#lucht)"/>
+      <polygon points="1180,0 1420,0 1245,900 1005,900" fill="#B8895A" opacity=".07"/>
+      <g class="laag ver rijdt"><use href="#tegel-ver"/><use href="#tegel-ver" x="1600"/></g>
+      <g class="huizen-wrap"><g class="laag huizen rijdt"><use href="#tegel-huizen"/><use href="#tegel-huizen" x="1600"/></g></g>
+
+      <!-- hoofdstuk 1: het depot -->
+      <g class="decor depot">
+        <rect y="420" width="1600" height="344" fill="#2E3337"/>
+        <rect y="420" width="1600" height="10" fill="#3D444A"/>
+        <rect x="800" y="528" width="300" height="12" fill="#B8895A"/>
+        <g fill="#3D444A"><rect x="400" y="540" width="300" height="224"/><rect x="1240" y="540" width="300" height="224"/></g>
+        <g stroke="#2E3337" stroke-width="4"><path d="M400 566h300M1240 566h300"/><path d="M400 592h300M1240 592h300"/><path d="M400 618h300M1240 618h300"/><path d="M400 644h300M1240 644h300"/><path d="M400 670h300M1240 670h300"/><path d="M400 696h300M1240 696h300"/><path d="M400 722h300M1240 722h300"/><path d="M400 748h300M1240 748h300"/></g>
+        <rect x="800" y="540" width="300" height="224" fill="#17191B"/>
+        <rect x="800" y="540" width="300" height="70" fill="#FFE9C4" opacity=".1"/>
+      </g>
+
+      <rect y="764" width="1600" height="26" fill="#3A4046"/>
+      <rect y="786" width="1600" height="4" fill="#565D63"/>
+      <rect y="790" width="1600" height="110" fill="#1A1C1E"/>
+      <g class="laag strepen rijdt" fill="#565D63"><rect x="0" y="856" width="80" height="6"/><rect x="160" y="856" width="80" height="6"/><rect x="320" y="856" width="80" height="6"/><rect x="480" y="856" width="80" height="6"/><rect x="640" y="856" width="80" height="6"/><rect x="800" y="856" width="80" height="6"/><rect x="960" y="856" width="80" height="6"/><rect x="1120" y="856" width="80" height="6"/><rect x="1280" y="856" width="80" height="6"/><rect x="1440" y="856" width="80" height="6"/><rect x="1600" y="856" width="80" height="6"/><rect x="1760" y="856" width="80" height="6"/><rect x="1920" y="856" width="80" height="6"/><rect x="2080" y="856" width="80" height="6"/><rect x="2240" y="856" width="80" height="6"/><rect x="2400" y="856" width="80" height="6"/><rect x="2560" y="856" width="80" height="6"/><rect x="2720" y="856" width="80" height="6"/><rect x="2880" y="856" width="80" height="6"/><rect x="3040" y="856" width="80" height="6"/><rect x="3200" y="856" width="80" height="6"/></g>
+
+      <!-- hoofdstuk 1: lopende band met pakketten -->
+      <g class="decor depot">
+        <rect x="812" y="716" width="366" height="12" rx="6" fill="#7C8388"/>
+        <g fill="#565D63"><rect x="850" y="728" width="8" height="64"/><rect x="1110" y="728" width="8" height="64"/></g>
+        <g class="pakje" style="--v:0"><rect x="820" y="670" width="52" height="46" rx="3" fill="#D9B58C"/><rect x="842" y="670" width="8" height="46" fill="#B8895A"/></g>
+        <g class="pakje" style="--v:1"><rect x="820" y="678" width="44" height="38" rx="3" fill="#C9A074"/><rect x="838" y="678" width="8" height="38" fill="#A0764B"/></g>
+        <g class="pakje" style="--v:2"><rect x="820" y="664" width="60" height="52" rx="3" fill="#D9B58C"/><rect x="846" y="664" width="8" height="52" fill="#B8895A"/></g>
+        <g class="pakje" style="--v:3"><rect x="820" y="672" width="46" height="44" rx="3" fill="#E3C7A6"/><rect x="839" y="672" width="8" height="44" fill="#B8895A"/></g>
+      </g>
+
+      <!-- hoofdstuk 3: afleveren aan de deur -->
+      <g class="decor deur">
+        <path d="M770 440L970 298L1170 440Z" fill="#25282B"/>
+        <rect x="790" y="440" width="360" height="324" fill="#474E54"/>
+        <rect x="814" y="560" width="58" height="96" rx="3" fill="#2E3337"/>
+        <rect x="1032" y="560" width="92" height="96" rx="3" fill="#E8C999"/>
+        <path d="M1078 560v96M1032 608h92" stroke="#474E54" stroke-width="5"/>
+        <rect x="895" y="574" width="100" height="190" rx="4" fill="#8A6238"/>
+        <rect x="915" y="596" width="60" height="52" rx="3" fill="#FFE9C4" opacity=".85"/>
+        <circle cx="982" cy="678" r="5" fill="#EFE6DC"/>
+        <circle cx="1013" cy="590" r="20" fill="#FFE9C4" opacity=".12"/><circle cx="1013" cy="590" r="6" fill="#FFE9C4"/>
+        <rect x="880" y="758" width="130" height="8" fill="#7C8388"/>
+        <g transform="translate(1128 764)"><g class="bezorger">
+          <rect x="-13" y="-58" width="11" height="58" rx="4" fill="#1A1C1E"/><rect x="2" y="-58" width="11" height="58" rx="4" fill="#1A1C1E"/>
+          <rect x="-20" y="-134" width="40" height="82" rx="14" fill="#B8895A"/>
+          <circle cy="-150" r="16" fill="#EFE6DC"/><path d="M-16-152a16 16 0 0 1 32 0Z" fill="#26292C"/><rect x="-27" y="-156" width="16" height="5" rx="2" fill="#26292C"/>
+          <rect x="-54" y="-114" width="38" height="32" rx="3" fill="#D9B58C" stroke="#8A6238" stroke-width="2"/>
+          <rect x="-34" y="-106" width="34" height="10" rx="5" fill="#A0764B"/>
+        </g></g>
+        <g transform="translate(945 522)"><g class="vink"><circle r="27" fill="#B8895A"/><path d="M-12 1l8 8 16-17" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      </g>
+
+      <!-- de bus -->
+      <g transform="translate(1160 796)"><g class="bus rijdt">
+        <polygon points="400,-84 700,-130 700,30 400,-58" fill="url(#lichtbundel)"/>
+        <path d="M8-196H290L350-118L390-106Q400-103 400-90V-22Q400-12 390-12H10Q0-12 0-22V-188Q0-196 8-196Z" fill="#F3F2EF"/>
+        <path d="M0-40H400V-22Q400-12 390-12H10Q0-12 0-22Z" fill="#383E42"/>
+        <rect x="0" y="-58" width="400" height="10" fill="#B8895A"/>
+        <path d="M262-180H296L340-122H262Z" fill="#26292C"/>
+        <path d="M250-190V-58" stroke="#D9D6D0" stroke-width="3"/>
+        <g transform="translate(201 -26) scale(1.35)"><path d="M3-8L-4 1H1L-2 8L6-2H1L4-8Z" fill="#4FB97E"/></g>
+        <rect x="390" y="-86" width="10" height="20" rx="3" fill="#FFE9C4"/>
+        <use href="#pt-icoon" transform="translate(72 -178) scale(.25)"/>
+        <circle cx="84" cy="-4" r="44" fill="#1A1C1E"/><circle cx="318" cy="-4" r="44" fill="#1A1C1E"/>
+        <g transform="translate(84 0)"><g class="wiel rijdt"><circle r="34" fill="#0F1011"/><circle r="17" fill="#7C8388"/><path d="M-17 0H17M0-17V17" stroke="#26292C" stroke-width="5"/><circle r="5" fill="#26292C"/></g></g>
+        <g transform="translate(318 0)"><g class="wiel rijdt"><circle r="34" fill="#0F1011"/><circle r="17" fill="#7C8388"/><path d="M-17 0H17M0-17V17" stroke="#26292C" stroke-width="5"/><circle r="5" fill="#26292C"/></g></g>
+      </g></g>
+
+      <!-- hoofdstuk 4: terugkoppeling -->
+      <g class="decor rapport"><g transform="translate(1150 340)">
+        <path d="M16 0H384a16 16 0 0 1 16 16V214a16 16 0 0 1-16 16H132L100 250L98 230H16a16 16 0 0 1-16-16V16A16 16 0 0 1 16 0Z" fill="#F3F2EF"/>
+        <text x="28" y="54" font-family="Archivo, Helvetica, sans-serif" font-weight="800" font-size="34" fill="#26292C">Route afgerond</text>
+        <g class="regel" style="--v:0"><circle cx="42" cy="98" r="14" fill="#B8895A"/><path d="M35 98l5 5 9-10" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="70" y="107" font-family="Figtree, Helvetica, sans-serif" font-weight="600" font-size="26" fill="#383E42">Pakketten afgeleverd</text></g>
+        <g class="regel" style="--v:1"><circle cx="42" cy="142" r="14" fill="#B8895A"/><path d="M35 142l5 5 9-10" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="70" y="151" font-family="Figtree, Helvetica, sans-serif" font-weight="600" font-size="26" fill="#383E42">Bijzonderheden gemeld</text></g>
+        <g class="regel" style="--v:2"><circle cx="42" cy="186" r="14" fill="#B8895A"/><path d="M35 186l5 5 9-10" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="70" y="195" font-family="Figtree, Helvetica, sans-serif" font-weight="600" font-size="26" fill="#383E42">Morgen weer ingepland</text></g>
+      </g></g>
+    </svg>
+  </div>
+  <div class="hoofdstukken" role="group" aria-label="Zo verloopt een rit, in vier hoofdstukken">
+    <div class="balken">
+      <button type="button" class="speler-knop" aria-label="Pauzeer de animatie">
+        <svg class="pauze" viewBox="0 0 18 18" aria-hidden="true"><rect x="3" y="2" width="4" height="14" rx="1"/><rect x="11" y="2" width="4" height="14" rx="1"/></svg>
+        <svg class="speel" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 2.5v13l11-6.5z"/></svg>
+      </button>
+      <button type="button" class="hoofdstuk actief" aria-current="step"><span class="balk"><span></span></span><strong><span class="nr">1</span> Op tijd geladen</strong><span class="uitleg">Klaar bij depot of afzender.</span></button>
+      <button type="button" class="hoofdstuk"><span class="balk"><span></span></span><strong><span class="nr">2</span> Route gereden</strong><span class="uitleg">Vast, koerier of spoed.</span></button>
+      <button type="button" class="hoofdstuk"><span class="balk"><span></span></span><strong><span class="nr">3</span> Netjes afgeleverd</strong><span class="uitleg">Gescand en afgegeven.</span></button>
+      <button type="button" class="hoofdstuk"><span class="balk"><span></span></span><strong><span class="nr">4</span> Teruggekoppeld</strong><span class="uitleg">U weet wat er geleverd is.</span></button>
+    </div>
+    <p class="ondertitel" aria-hidden="true"><strong></strong><span></span></p>
+  </div></div>
+    </div>
+    <div class="kaart">
+      <span class="eyebrow" style="color:var(--accent-dark)">Vrijblijvend</span>
+      <h2>Wij bellen u terug</h2>
+      <p class="sub">Laat uw nummer achter. Wij bellen binnen één werkdag en bespreken wat u nodig heeft.</p>
+      <form method="POST" action="https://formsubmit.co/info@parcel-toppers.nl">
+          <input type="hidden" name="_subject" value="Nieuwe transportaanvraag via de website">
+          <input type="hidden" name="_next" value="https://parcel-toppers.nl/bedankt.html">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <p class="verborgen"><label>Niet invullen <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+          <label>Bedrijfsnaam<input class="input" type="text" name="bedrijf" autocomplete="organization" required></label>
+          <div class="rij">
+            <label>Naam<input class="input" type="text" name="naam" autocomplete="name" required></label>
+            <label>Telefoonnummer<input class="input" type="tel" name="telefoon" autocomplete="tel" required></label>
+          </div>
+          <label><span>E-mailadres <small>(optioneel)</small></span><input class="input" type="email" name="email" autocomplete="email"></label>
+          <label><span>Waar kunnen we u mee helpen? <small>(optioneel)</small></span><input class="input" type="text" name="vraag" placeholder="Bijv. extra bussen in december"></label>
+          <button class="btn btn-cta" type="submit">Bel mij terug</button>
+          <small class="onder">Wij bellen binnen één werkdag · vrijblijvend</small>
+        </form>
+    </div>
+  </div>
+</section>
+
+<section class="usps" aria-label="Waarom Parcel Toppers">
+  <div class="wrap">
+    <div class="usp"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Snel schakelen, ook voor spoed</div>
+    <div class="usp"><svg class="i" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>85% elektrisch, rest Euro 6</div>
+    <div class="usp"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Inzetbaar door heel Nederland</div>
+    <div class="usp"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Eén vast aanspreekpunt</div>
+  </div>
+</section>
+
+<section id="diensten" class="section alt licht" aria-labelledby="diensten-titel">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Diensten</span>
+      <h2 id="diensten-titel">Wanneer u ons belt</h2>
+    </div>
+    <div class="diensten">
+      <div class="dienst">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 013-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 01-3 3H3"/></svg>
+        <h3>Een route valt uit</h3>
+        <p>Chauffeur ziek of onderaannemer afgehaakt? Wij nemen de route over.</p>
+      </div>
+      <div class="dienst">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+        <h3>Het volume piekt</h3>
+        <p>Extra bussen en chauffeurs bij drukte en feestdagen.</p>
+      </div>
+      <div class="dienst">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2.5"/><path d="M9.5 2.5h5"/></svg>
+        <h3>Het moet vandaag nog</h3>
+        <p>Spoed- en koeriersritten, rechtstreeks van A naar B.</p>
+      </div>
+      <div class="dienst">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <h3>U zoekt een vaste partner</h3>
+        <p>Wij nemen complete routes en postcodegebieden over.</p>
+      </div>
+      <div class="dienst">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/><path d="M3 9h18"/></svg>
+        <h3>Winkels of klanten beleveren</h3>
+        <p>Distributie en palletvervoer op vaste tijden.</p>
+      </div>
+      <div class="dienst">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.8 3 2.8 15 0 18c-2.8-3-2.8-15 0-18z"/></svg>
+        <h3>Het gaat de grens over</h3>
+        <p>Internationale ritten, met hetzelfde aanspreekpunt.</p>
+      </div>
+    </div>
+    
+    <div class="sec-foot">
+      <a class="btn btn-dark" href="#opdrachtgevers">Bel mij terug</a>
+      <p>Andere vraag? Leg hem voor, dan hoort u wat we kunnen.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section wagenpark licht" id="wagenpark" aria-labelledby="wagenpark-titel">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Wagenpark</span>
+      <h2 id="wagenpark-titel">Schoon <em>bezorgd.</em></h2>
+      <p class="lead">85% van ons wagenpark rijdt elektrisch, de rest is Euro 6-diesel. Uw zendingen komen schoon aan, ook in zero-emissiezones.</p>
+    </div>
+    <div>
+      <div class="getal">85<span>%</span></div>
+      <div class="verdeling" aria-hidden="true"><span class="e"></span><span class="d"></span></div>
+      <ul class="inzet">
+        <li><div><strong>Elektrisch.</strong> <span>Onze standaard voor routes en stadsdistributie.</span></div></li>
+        <li class="diesel"><div><strong>Euro 6-diesel.</strong> <span>De schoonste dieselnorm, alleen voor spoed en internationale ritten.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section dark reken" aria-labelledby="waarom-titel">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Onze belofte</span>
+      <h2 id="waarom-titel">Waar u op kunt <em>rekenen.</em></h2>
+      <p>Betrouwbare partner voor pakketdiensten, vervoerders, webshops en verladers. Van één rit tot dagelijkse routes, door heel Nederland.</p>
+    </div>
+    <ul class="punten">
+      <li><strong>Uw rit wordt gereden</strong><span>Valt een chauffeur uit, dan regelen wij vervanging.</span></li>
+      <li><strong>Snel antwoord</strong><span>Op elke aanvraag reageren we binnen één werkdag.</span></li>
+      <li><strong>Eén aanspreekpunt</strong><span>U belt met iemand die kan beslissen.</span></li>
+      <li><strong>Chauffeurs die uw werkwijze kennen</strong><span>Vaste gezichten op uw routes, netjes en representatief.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-label="Direct regelen">
+  <div class="wrap kies">
+    <article>
+      <span class="eyebrow">Opdrachtgevers</span>
+      <h2>Rit te vergeven?</h2>
+      <p>Laat uw nummer achter. Wij bellen binnen één werkdag.</p>
+      <a class="btn btn-cta" href="#opdrachtgevers">Bel mij terug</a>
+    </article>
+    <article class="licht">
+      <span class="eyebrow">Chauffeurs</span>
+      <h2>Kom rijden.</h2>
+      <p>Vaste routes, in loondienst of als zzp'er. Aanmelden kost één minuut.</p>
+      <a class="btn btn-dark" href="#werken">Meld je aan</a>
+    </article>
+  </div>
+</section>
+
+</div>
+
+<div class="blad" id="opdrachtgevers">
+  <section class="phead">
+    <div class="wrap">
+      <span class="eyebrow">Voor opdrachtgevers</span>
+      <h1>Wij bellen u <em>terug.</em></h1>
+      <p class="lead">Laat uw gegevens achter. Wij bellen binnen één werkdag en bespreken wat u nodig heeft.</p>
+    </div>
+  </section>
+  <section class="section blad-inhoud licht" aria-label="Terugbelverzoek">
+    <div class="wrap">
+      <div class="zijkant">
+        <h2>Zo gaat het verder</h2>
+        <ol class="vervolg">
+          <li>U laat uw gegevens achter.</li>
+          <li>Wij bellen binnen één werkdag.</li>
+          <li>U ontvangt een voorstel op maat.</li>
+        </ol>
+        <p class="zij-noot">85% van ons wagenpark rijdt volledig elektrisch, de rest is Euro 6-diesel.</p>
+      </div>
+      <div class="kaart">
+        <form method="POST" action="https://formsubmit.co/info@parcel-toppers.nl">
+          <input type="hidden" name="_subject" value="Nieuwe transportaanvraag via de website">
+          <input type="hidden" name="_next" value="https://parcel-toppers.nl/bedankt.html">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <p class="verborgen"><label>Niet invullen <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+          <label>Bedrijfsnaam<input class="input" type="text" name="bedrijf" autocomplete="organization" required></label>
+          <div class="rij">
+            <label>Naam<input class="input" type="text" name="naam" autocomplete="name" required></label>
+            <label>Telefoonnummer<input class="input" type="tel" name="telefoon" autocomplete="tel" required></label>
+          </div>
+          <label><span>E-mailadres <small>(optioneel)</small></span><input class="input" type="email" name="email" autocomplete="email"></label>
+          <label><span>Waar kunnen we u mee helpen? <small>(optioneel)</small></span><input class="input" type="text" name="vraag" placeholder="Bijv. extra bussen in december"></label>
+          <button class="btn btn-cta" type="submit">Bel mij terug</button>
+          <small class="onder">Wij bellen binnen één werkdag · vrijblijvend</small>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="blad" id="werken">
+  <section class="phead">
+    <div class="wrap">
+      <span class="eyebrow">Werken als chauffeur</span>
+      <h1>Kom bij ons <em>rijden.</em></h1>
+      <p class="lead">Vaste routes, in loondienst of als zzp'er. Laat je gegevens achter, wij bellen je.</p>
+    </div>
+  </section>
+  <section class="section blad-inhoud licht" aria-label="Aanmelden als chauffeur">
+    <div class="wrap">
+      <div class="zijkant">
+        <h2>Wat we vragen</h2>
+        <ul class="eisen">
+          <li>Rijbewijs B</li>
+          <li>Je spreekt Nederlands</li>
+          <li>Betrouwbaar en representatief</li>
+          <li>Als zzp'er: ingeschreven bij de KvK</li>
+        </ul>
+      </div>
+      <div class="kaart">
+        <span class="eyebrow" style="color:var(--accent-dark)">1 minuut</span>
+        <h2>Meld je aan</h2>
+        <p class="sub">Geen cv nodig. Wij bellen je binnen een werkdag.</p>
+        <form method="POST" action="https://formsubmit.co/info@parcel-toppers.nl">
+          <input type="hidden" name="_subject" value="Nieuwe chauffeursaanmelding via de website">
+          <input type="hidden" name="_next" value="https://parcel-toppers.nl/bedankt.html">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+        
+        <p class="verborgen"><label>Niet invullen <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+        <label>Naam<input class="input" type="text" name="naam" autocomplete="name" required></label>
+        <label>Telefoonnummer<input class="input" type="tel" name="telefoon" autocomplete="tel" required></label>
+        <label>E-mailadres<input class="input" type="email" name="email" autocomplete="email" required></label>
+        <label>Woonplaats<input class="input" type="text" name="woonplaats" autocomplete="address-level2" required></label>
+        <small class="onder">We gebruiken je gegevens alleen om contact met je op te nemen.</small>
+        <button class="btn btn-cta" type="submit">Meld je aan</button>
+      </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzc0LjAwIDQyMi40NCI+Cjx0aXRsZT5QYXJjZWwgVG9wcGVyczwvdGl0bGU+CjxnIGZpbGw9IiNCODg5NUEiPjxwYXRoIGQ9Ik0zMzYuOTQsNTkuOTdjLTIuNiwuNjgtNS4yNiwxLjQyLTcuOTgsMi4xNi0uOTMsLjI1LTEuNzksLjQ5LTIuNzIsLjc0LTMuMzQsLjkzLTYuNjgsMS44NS0xMC4yLDIuNzgtMi4yOSwuNjItNC42NCwxLjI0LTYuOTksMS45Mi0yLjA0LC41Ni00LjE0LDEuMTEtNi4yNCwxLjczLTEuMywuMzctMi42LC42OC0zLjg5LDEuMDUtNDIuNzIsMTEuNjItOTcuOTMsMjYuNzEtMTY5LjQsNDYuMThsLTMxLjk2LDc4LjA4LDk5LjY2LTI3LjUxLTc0LjEzLDE3MC41Ny0xOS4zNSw0NC41MS0uMjUsLjYyLC45My0uMjUsMzkuODgtMTIuMDZzMTAuNTctMy4yMSwxMC41Ny0zLjIxbDI1LjQxLTcuNjcsMTYuOTQtNS4xMyw5NC40Ny0yMTAuNTEsNjIuNDQtMTguNTUsNDYuNzQtMTMuOTEsNDMuNTktODAuODctMTAzLjYyLDI4LjI1Yy0xLjMsLjM3LTIuNiwuNjgtMy44OSwxLjA1WiIgLz48L2c+PGcgZmlsbD0iI0ZGRkZGRiI+PHBhdGggZD0iTTQwOC40NywxMzcuMDZsLS4wNi0uMDYtNDMuMDMsMTIuOGM3LjU0LDE4Ljk4LDExLjc1LDM5LjY5LDExLjc1LDYxLjM5LDAsOTAuNTctNzIuNTIsMTY0LjE0LTE2Mi42NiwxNjUuODdsLTkuNTIsMi45MS0xNi45NCw1LjEzLTYyLjk0LDE4Ljk4YzI2LjM0LDExLjgxLDU1LjUyLDE4LjM2LDg2LjE4LDE4LjM2LDExNi42NiwwLDIxMS4xOS05NC41MywyMTEuMTktMjExLjE5LDAtMjYuMTUtNC43Ni01MS4xOS0xMy40OC03NC4zMWwtLjQ5LC4xMloiIC8+PHBhdGggZD0iTTQ1LjI1LDIxMS4yNXYtLjA2YzAtOTEuNjIsNzQuMzEtMTY1LjkzLDE2NS45My0xNjUuOTMsMTcuNSwwLDM0LjQ0LDIuNzIsNTAuMjYsNy43OWw2Ni4xNS0xOC4wNUMyOTQuMjIsMTIuODYsMjU0LjIyLDAsMjExLjEzLDAsOTQuNTMsMCwwLDk0LjUzLDAsMjExLjE5YzAsNjYuMDksMzAuMzYsMTI1LjEzLDc3LjksMTYzLjgzbDEuMjQtMi43OCwuMjUtLjYyLDE3LjQzLTQwLjEyYy0zMS43OC0zMC4yMy01MS41Ni03Mi44OS01MS41Ni0xMjAuMjVaIiAvPjwvZz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTYzNS4wMCwwKSIgZmlsbD0iI0I4ODk1QSI+PHBhdGggZD0iTTExMjguMDksMjE0LjcxaDM1LjE4bDYuNDctMzIuNTJoMjQuODFjMTIuNTUsMCwyMy40My0yLjEsMzIuNy02LjM3LDkuMjEtNC4yNywxNi4zOC0xMC4zMiwyMS4zMy0xOC4xMSw1LjAxLTcuODUsNy40OC0xNi45NCw3LjQ4LTI3LjM5LDAtMTIuNjctNC4zOS0yMi41LTEzLjE3LTI5LjQ5LTguNzgtNi45OS0yMS4yMS0xMC41MS0zNy4zNC0xMC41MWgtNTIuNjFsLTI0LjkxLDEyNC40NSwuMDYtLjA2Wm04Ny4yMy05Mi45MmMzLjQsMi40Nyw1LjEzLDYuMzcsNS4xMywxMS41NiwwLDYuNzQtMi4xNiwxMS45OS02LjQzLDE1LjY0LTQuMjcsMy42NS0xMC4yLDUuNS0xNy45Myw1LjVoLTIwLjg3bDcuMjgtMzYuNDFoMTguNDJjNi4xOCwwLDEwLjk0LDEuMjQsMTQuNCwzLjcxWiIgLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwNi4wMCwwKSIgZmlsbD0iI0I4ODk1QSI+PHBvbHlnb24gcG9pbnRzPSI4MjkuNjEgOTAuMzIgNzk0LjkzIDkwLjMyIDcxNS4xMSAyMTQuNzcgNzE1LjE3IDIxNC43NyA3NTIuMzMgMjE0Ljc3IDc2Ni42OSAxOTAuNiA3ODIuMTIgMTY0LjY0IDc4Mi4xMiAxNjQuNjQgODA2LjA0IDEyNC4zOCA4MTkuNjggMTkwLjYgODI0LjY2IDIxNC43NyA4NTkuNjYgMjE0Ljc3IDgyOS42MSA5MC4zMiIgLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTY1LjAwLDApIiBmaWxsPSIjQjg4OTVBIj48cGF0aCBkPSJNNTk4LjU4LDIxNC44NGgzNS4xOGw2LjU4LTMzLjA4aDE3LjY5bDE4LjUxLDMzLjAxaDM2Ljc4bC0yMS4xNy0zNy4yMmMxLjkyLS42NywzLjgtMS40LDUuNTktMi4yMyw5LjIxLTQuMjcsMTYuMzgtMTAuMjYsMjEuMzktMTguMDUsNS4wMS03LjczLDcuNTQtMTYuODIsNy41NC0yNy4yNiwwLTEyLjQ5LTQuMzMtMjIuMTktMTMuMDQtMjkuMTgtOC42Ni02Ljk5LTIxLjAyLTEwLjUxLTM3LjAzLTEwLjUxaC01My4xN2wtMjQuOTEsMTI0LjQ1LC4wNiwuMDZabTg3LjQyLTkzLjA0YzMuNCwyLjQ3LDUuMTMsNi4zNyw1LjEzLDExLjU2LDAsNi43NC0yLjE2LDExLjk5LTYuNDMsMTUuNjQtNC4yNywzLjY1LTEwLjI2LDUuNS0xOC4xMSw1LjVoLTIwLjgzbDcuMzctMzYuNDFoMTguNDdjNi4xOCwwLDEwLjk0LDEuMjQsMTQuNCwzLjcxWiIgLz48L2c+PG1hc2sgaWQ9ImNtYXNrIiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4PSIxMjAwIiB5PSIwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCI+PHJlY3QgeD0iMTIwMCIgeT0iMCIgd2lkdGg9IjYwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiNmZmYiLz48cG9seWdvbiBwb2ludHM9IjEzMTYuMCwxNTIuNSAxNjM3LjIsLTY1LjkgMTU1MC44LDM3MC45IiBmaWxsPSIjMDAwIi8+PC9tYXNrPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0zNjYuMDAsMCkiIGZpbGw9IiNCODg5NUEiPjxnIG1hc2s9InVybCgjY21hc2spIj48cGF0aCBkPSJNMTM3NS4wOCw5NC45Yy05LjI3LTQuNy0yMC4yOC03LjA1LTMzLjA4LTcuMDUtMTEuMzgsMC0yMS44MiwxLjg1LTMxLjM0LDUuNS05LjUyLDMuNzEtMTcuNzQsOC45LTI0LjYxLDE1LjU4LTYuODYsNi42OC0xMi4yNCwxNC41OS0xNi4wMSwyMy42Mi0zLjc3LDkuMDMtNS42OSwxOS4xNy01LjY5LDI5LjkyczIuNDcsMjAuMjgsNy40OCwyOC40NGM0Ljk1LDguMTYsMTIuMDYsMTQuNTksMjEuMzMsMTkuMjksOS4yNyw0LjcsMjAuMjgsNy4wNSwzMy4wOCw3LjA1LDExLjM4LDAsMjEuODItMS43OSwzMS4zNC01LjUsOS41Mi0zLjcxLDE3Ljc0LTguOSwyNC42MS0xNS41OHMxMi4yNC0xNC41MywxNi4wMS0yMy42MmMzLjc3LTkuMDMsNS42OS0xOS4xNyw1LjY5LTI5Ljkycy0yLjQ3LTIwLjI4LTcuNDgtMjguNDRjLTQuOTUtOC4xNi0xMi4wNi0xNC41OS0yMS4zMy0xOS4yOVptLTkuNCw2Ni4zNGMtMS43OSw1LjI2LTQuMzMsOS44OS03LjczLDEzLjk3LTMuMzQsNC4wOC03LjQyLDcuMy0xMi4yNCw5LjUyLTQuODIsMi4yOS0xMC4yNiwzLjQtMTYuNDUsMy40bC0uMDYtLjA2Yy02LjI0LDAtMTEuNTYtMS4xNy0xNS44OS0zLjQ2LTQuMzMtMi4yOS03LjY3LTUuNTYtOS45NS05Ljc3LTIuMjktNC4yLTMuNDYtOS4wMy0zLjQ2LTE0LjQ3LDAtNS44MSwuODctMTEuMzEsMi42Ni0xNi41MSwxLjc5LTUuMjYsNC4zMy05Ljg5LDcuNzMtMTMuOTcsMy40LTQuMDgsNy40OC03LjMsMTIuMzYtOS41Miw0Ljg4LTIuMjksMTAuMTQtMy40LDE2LjM4LTMuNHMxMS41NiwxLjE3LDE1Ljg5LDMuNDZjNC4zMywyLjM1LDcuNjcsNS41Niw5Ljk1LDkuNzEsMi4yOSw0LjE0LDMuNDYsOC43OCwzLjQ2LDE0LjU5cy0uODcsMTEuMzEtMi42NiwxNi41MVoiIC8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNC4wMCwtMTczLjA1KSIgZmlsbD0iI0I4ODk1QSI+PHBvbHlnb24gcG9pbnRzPSIxMTIyLjQxIDI5MC41NyAxMTI3LjkxIDI2My4zNyAxMDMwLjQ3IDI2My4zNyAxMDA1LjU2IDM4Ny44MiAxMTA1LjI4IDM4Ny44MiAxMTEwLjk3IDM2MC42MiAxMDQ1LjgxIDM2MC42MiAxMDUwLjMgMzM3Ljg3IDEwNTUuNTEgMzExLjUzIDEwNTkuNjUgMjkwLjU3IDExMjIuNDEgMjkwLjU3IiAvPjxwb2x5Z29uIHBvaW50cz0iMTEwOS4yNCAzMzcuODcgMTExNC4zNyAzMTEuNTMgMTA3My4xIDMxMS41MyAxMDY3LjkgMzM3Ljg3IDExMDkuMjQgMzM3Ljg3IiAvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzguMDAsLTE3My4wNSkiIGZpbGw9IiNCODg5NUEiPjxwb2x5Z29uIHBvaW50cz0iMTAzMC40NyAyNjMuMzcgMTA2NS4wMiAyNjMuMzcgMTA0NS44MSAzNjAuNjIgMTExMC45NyAzNjAuNjIgMTEwNS4yOCAzODcuODIgMTAwNS41NiAzODcuODIiIC8+PC9nPgo8ZyBmaWxsPSIjRkZGRkZGIj48cG9seWdvbiBwb2ludHM9IjYxMC4yNiAyNjMuMzcgNDk4Ljc5IDI2My4zNyA0OTMuMSAyOTEuMjUgNTMxLjMxIDI5MS4yNSA1MTEuOTYgMzg3Ljc2IDUxMi4wMiAzODcuNzYgNTQ3LjIgMzg3Ljc2IDU2Ni41NSAyOTEuMjUgNjA0LjU3IDI5MS4yNSA2MTAuMjYgMjYzLjM3IiAvPjxwYXRoIGQ9Ik03MTIuNzYsMjY3Ljk0Yy05LjI3LTQuNy0yMC4yOC03LjA1LTMzLjA4LTcuMDUtMTEuMzgsMC0yMS44MiwxLjg1LTMxLjM0LDUuNS05LjUyLDMuNzEtMTcuNzQsOC45LTI0LjYxLDE1LjU4LTYuODYsNi42OC0xMi4yNCwxNC41My0xNi4wMSwyMy42Mi0zLjc3LDkuMDMtNS42OSwxOS4xNy01LjY5LDI5LjkyczIuNDcsMjAuMjgsNy40OCwyOC40NGM0Ljk1LDguMTYsMTIuMDYsMTQuNTksMjEuMzMsMTkuMjksOS4yNyw0LjcsMjAuMjgsNy4wNSwzMy4wOCw3LjA1LDExLjM4LDAsMjEuODItMS44NSwzMS4zNC01LjUsOS41Mi0zLjcxLDE3Ljc0LTguOSwyNC42MS0xNS41OCw2Ljg2LTYuNjgsMTIuMjQtMTQuNTksMTYuMDEtMjMuNjIsMy43Ny05LjAzLDUuNjktMTkuMTcsNS42OS0yOS45MnMtMi41My0yMC4yOC03LjQ4LTI4LjQ0LTEyLjA2LTE0LjU5LTIxLjMzLTE5LjI5Wm0tOS40LDY2LjM0Yy0xLjc5LDUuMjYtNC4zMyw5Ljg5LTcuNzMsMTMuOTctMy4zNCw0LjA4LTcuNDIsNy4zLTEyLjI0LDkuNTItNC44MiwyLjI5LTEwLjI2LDMuNC0xNi40NSwzLjRsLS4wNi0uMDZjLTYuMjQsMC0xMS41Ni0xLjE3LTE1Ljg5LTMuNDYtNC4zMy0yLjI5LTcuNjctNS41Ni05Ljk1LTkuNzctMi4yOS00LjItMy40Ni05LjAzLTMuNDYtMTQuNDcsMC01LjgxLC44Ny0xMS4zMSwyLjY2LTE2LjUxLDEuNzktNS4yNSw0LjMzLTkuODksNy43My0xMy45NywzLjQtNC4wOCw3LjQ4LTcuMywxMi4zNi05LjUyLDQuODgtMi4yOSwxMC4xNC0zLjQsMTYuMzgtMy40czExLjU2LDEuMTcsMTUuODksMy40NmM0LjMzLDIuMzUsNy42Nyw1LjU2LDkuOTUsOS43MSwyLjI5LDQuMTQsMy40Niw4Ljc4LDMuNDYsMTQuNTlzLS44NywxMS4zMS0yLjY2LDE2LjUxWiIgLz48cGF0aCBkPSJNODYyLjAxLDI3My44MmMtOC43OC02Ljk5LTIxLjIxLTEwLjUxLTM3LjM0LTEwLjUxaC01Mi42MWwtMjQuOTEsMTI0LjQ1LC4wNi0uMDZoMzUuMThsNi40Ny0zMi41MmgyNC44MWMxMi41NSwwLDIzLjQzLTIuMSwzMi43LTYuMzcsOS4yMS00LjI3LDE2LjMyLTEwLjMyLDIxLjMzLTE4LjExLDUuMDEtNy44NSw3LjQ4LTE2Ljk0LDcuNDgtMjcuMzksMC0xMi42Ny00LjM5LTIyLjUtMTMuMTctMjkuNDlabS0yOC44Nyw0OC4xNmMtNC4yNywzLjY1LTEwLjIsNS41LTE3LjkzLDUuNWgtMjAuODdsNy4yOC0zNi40MWgxOC40MmM2LjE4LDAsMTAuOTQsMS4yNCwxNC40LDMuNzEsMy40LDIuNDcsNS4xMyw2LjM3LDUuMTMsMTEuNTYsMCw2Ljc0LTIuMTYsMTEuOTktNi40MywxNS42NFoiIC8+PHBhdGggZD0iTTk5MS4yMiwyNzMuODJjLTguNzgtNi45OS0yMS4yMS0xMC41MS0zNy4zNC0xMC41MWgtNTIuNjFsLTI0LjkxLDEyNC40NSwuMDYtLjA2aDM1LjE4bDYuNDctMzIuNTJoMjQuODFjMTIuNTUsMCwyMy40My0yLjEsMzIuNy02LjM3LDkuMjEtNC4yNywxNi4zMi0xMC4zMiwyMS4zMy0xOC4xMSw1LjAxLTcuODUsNy40OC0xNi45NCw3LjQ4LTI3LjM5LDAtMTIuNjctNC4zOS0yMi41LTEzLjE3LTI5LjQ5Wm0tMjguODcsNDguMTZjLTQuMjcsMy42NS0xMC4yLDUuNS0xNy45Myw1LjVoLTIwLjg3bDcuMjgtMzYuNDFoMTguNDJjNi4xOCwwLDEwLjk0LDEuMjQsMTQuNCwzLjcxLDMuNCwyLjQ3LDUuMTMsNi4zNyw1LjEzLDExLjU2LDAsNi43NC0yLjE2LDExLjk5LTYuNDMsMTUuNjRaIiAvPjxwb2x5Z29uIHBvaW50cz0iMTEyMi40MSAyOTAuNTcgMTEyNy45MSAyNjMuMzcgMTAzMC40NyAyNjMuMzcgMTAwNS41NiAzODcuODIgMTEwNS4yOCAzODcuODIgMTExMC45NyAzNjAuNjIgMTA0NS44MSAzNjAuNjIgMTA1MC4zIDMzNy44NyAxMDU1LjUxIDMxMS41MyAxMDU5LjY1IDI5MC41NyAxMTIyLjQxIDI5MC41NyIgLz48cG9seWdvbiBwb2ludHM9IjExMDkuMjQgMzM3Ljg3IDExMTQuMzcgMzExLjUzIDEwNzMuMSAzMTEuNTMgMTA2Ny45IDMzNy44NyAxMTA5LjI0IDMzNy44NyIgLz48cGF0aCBkPSJNMTI0NS42MiwzMzAuMjZjNS4wMS03LjczLDcuNTQtMTYuODIsNy41NC0yNy4yNiwwLTEyLjQ5LTQuMzMtMjIuMTktMTMuMDQtMjkuMTgtOC42Ni02Ljk5LTIxLjAyLTEwLjUxLTM3LjAzLTEwLjUxaC01My4xN2wtMjQuOTEsMTI0LjQ1LC4wNiwuMDZoMzUuMThsNi41OC0zMy4wOGgxNy42OWwxOC41MSwzMy4wMWgzNi43OGwtMjEuMTctMzcuMjJjMS45Mi0uNjcsMy44LTEuNCw1LjU5LTIuMjMsOS4yMS00LjI3LDE2LjM4LTEwLjI2LDIxLjM5LTE4LjA1Wm0tMzMuMTQtMzUuNDljMy40LDIuNDcsNS4xMyw2LjM3LDUuMTMsMTEuNTYsMCw2Ljc0LTIuMTYsMTEuOTktNi40MywxNS42NC00LjI3LDMuNjUtMTAuMjYsNS41LTE4LjExLDUuNWgtMjAuODNsNy4zNy0zNi40MWgxOC40N2M2LjE4LDAsMTAuOTQsMS4yNCwxNC40LDMuNzFaIiAvPjxwYXRoIGQ9Ik0xMzEyLjY0LDI4OS44OWMzLjQtMS4wNSw3LjQyLTEuNjEsMTIuMTgtMS42MSw2LjE4LDAsMTIuMTgsLjgsMTguMDUsMi40MSw1Ljg3LDEuNjEsMTEuMTksMy45NiwxNi4wNyw3LjA1bDEyLjgtMjYuMTVjLTUuNTYtMy40Ni0xMi4xOC02LjA2LTE5LjkxLTcuOTEtNy42Ny0xLjg1LTE1Ljk1LTIuNzgtMjQuODUtMi43OC0xMi4xOCwwLTIyLjc1LDEuODUtMzEuNzIsNS41LTguOTYsMy42NS0xNS44Myw4Ljg0LTIwLjcxLDE1LjQ2cy03LjMsMTQuNC03LjMsMjMuNDNjMCw1LjU2LDEuMTEsMTAuMjYsMy4yOCwxNC4wMywyLjE2LDMuNzcsNS4wNyw2LjkyLDguNTksOS4zNCwzLjUyLDIuNDcsNy40OCw0LjQ1LDExLjgxLDYuMDYsNC4zMywxLjYxLDguNjYsMi45NywxMi45OCw0LjA4LDQuMzMsMS4xMSw4LjI4LDIuMjMsMTEuODEsMy4yOCwzLjUyLDEuMDUsNi40MywyLjM1LDguNTksMy44MywyLjE2LDEuNDgsMy4yOCwzLjQ2LDMuMjgsNS45NCwwLDIuMjktLjgsNC4yLTIuNDcsNS44Ny0xLjY3LDEuNjctNC4wOCwyLjk3LTcuMywzLjgzLTMuMjEsLjkzLTYuOCwxLjM2LTExLjU2LDEuMzZzLTkuNDYtLjQ5LTE0LjIyLTEuNDJjLTQuNzYtLjk5LTkuNC0yLjM1LTEzLjk3LTQuMnMtOC45Ni00LjA4LTEzLjIzLTYuNjhsLTEzLjg1LDI2LjM0YzMuNzcsMi41Myw4LjM1LDQuODIsMTMuNjYsNi44Niw1LjM4LDIuMSwxMS4zMSwzLjcxLDE3LjgxLDQuODIsNi41NSwxLjExLDEzLjM1LDEuNjcsMjAuNDYsMS42N3YtLjA2YzEyLjI0LDAsMjIuODEtMS44NSwzMS44NC01LjUsOC45Ni0zLjY1LDE1Ljg5LTguODQsMjAuNzctMTUuNDYsNC44OC02LjY4LDcuMy0xNC40LDcuMy0yMy4zMSwwLTUuNDQtMS4wNS0xMC4wMi0zLjIxLTEzLjY2cy01LjA3LTYuNzQtOC43Mi05LjE1Yy0zLjcxLTIuNDEtNy42Ny00LjM5LTExLjkzLTUuODctNC4yNy0xLjQ4LTguNTMtMi43OC0xMi44Ni0zLjg5LTQuMzMtMS4xMS04LjM1LTIuMjMtMTEuOTMtMy4yOC0zLjU5LTEuMDUtNi40OS0yLjM1LTguNTktMy44OS0yLjE2LTEuNTUtMy4yMS0zLjUyLTMuMjEtNS44NywwLTIuMjMsLjg3LTQuMjcsMi42LTYuMTIsMS43My0xLjc5LDQuMjctMy4yOCw3LjY3LTQuMzNaIiAvPjwvZz4KPC9zdmc+" alt="Parcel Toppers" width="143" height="44">
+    <nav aria-label="Footer">
+      <a href="#diensten">Diensten</a>
+      <a href="#opdrachtgevers">Voor opdrachtgevers</a>
+      <a href="#werken">Werken als chauffeur</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+    <span>© 2026 Parcel Toppers · Almere</span>
+  </div>
+</footer>
+
+<script>
+// Pagina's: de homepage, "Voor opdrachtgevers" en "Werken als chauffeur".
+(function () {
+  var bladen = Array.prototype.slice.call(document.querySelectorAll('.blad'));
+  var kop = document.querySelector('.kop');
+  var menuKnop = document.querySelector('.menu-knop');
+
+  function sluitMenu() {
+    kop.classList.remove('menu-open');
+    menuKnop.setAttribute('aria-expanded', 'false');
+  }
+
+  function toon(id) {
+    var doel = id ? document.getElementById(id) : null;
+    var blad = doel ? doel.closest('.blad') : null;
+    if (!blad) { blad = document.getElementById('home'); doel = null; }
+    var wissel = blad.hidden; // bij een andere pagina direct bovenaan beginnen, zonder te schuiven
+    bladen.forEach(function (b) { b.hidden = b !== blad; });
+    document.querySelectorAll('.kop nav a').forEach(function (a) {
+      if (a.getAttribute('href') === '#' + blad.id) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    sluitMenu();
+    var gedrag = wissel ? 'instant' : 'smooth';
+    if (doel && doel !== blad && doel.id !== 'top') doel.scrollIntoView({ behavior: gedrag });
+    else window.scrollTo({ top: 0, behavior: gedrag });
+  }
+
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!link) return;
+    var id = link.getAttribute('href').slice(1);
+    var el = id ? document.getElementById(id) : null;
+    if (el && !el.closest('.blad')) return; // bijvoorbeeld de link "Naar de inhoud"
+    e.preventDefault();
+    toon(id);
+    try { history.pushState(null, '', '#' + id); } catch (fout) {}
+  });
+  window.addEventListener('popstate', function () { toon(location.hash.slice(1)); });
+
+  menuKnop.addEventListener('click', function () {
+    var open = kop.classList.toggle('menu-open');
+    menuKnop.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  toon(location.hash.slice(1));
+})();
+
+// Interactieve video in de hero: vier hoofdstukken die vanzelf doorlopen.
+(function () {
+  // Zet hier het pad naar de echte video (mp4), bijvoorbeeld 'video/parcel-toppers.mp4'.
+  // Zolang dit leeg is, speelt de getekende animatie.
+  var HERO_VIDEO = '';
+
+  var hero = document.querySelector('.rit');
+  if (!hero) return;
+  var podium = hero.querySelector('.podium');
+  var tabs = Array.prototype.slice.call(hero.querySelectorAll('.hoofdstuk'));
+  var speler = hero.querySelector('.speler-knop');
+  var ondertitel = hero.querySelector('.ondertitel');
+  var video = hero.querySelector('video');
+  var actief = 0;
+
+  function toon(i) {
+    actief = (i + tabs.length) % tabs.length;
+    tabs.forEach(function (tab, n) {
+      tab.classList.remove('actief');
+      tab.classList.toggle('klaar', n < actief);
+      tab.removeAttribute('aria-current');
+    });
+    var tab = tabs[actief];
+    void tab.offsetWidth; // laat de voortgangsbalk opnieuw beginnen
+    tab.classList.add('actief');
+    tab.setAttribute('aria-current', 'step');
+    podium.setAttribute('data-hoofdstuk', String(actief + 1));
+    ondertitel.querySelector('strong').textContent = tab.querySelector('strong').textContent;
+    ondertitel.querySelector('span').textContent = tab.querySelector('.uitleg').textContent;
+  }
+
+  function pauzeer(aan) {
+    hero.classList.toggle('gepauzeerd', aan);
+    speler.setAttribute('aria-label', aan ? 'Speel de animatie af' : 'Pauzeer de animatie');
+    if (video && !video.hidden) {
+      if (aan) video.pause(); else video.play().catch(function () {});
+    }
+  }
+
+  tabs.forEach(function (tab, n) {
+    tab.addEventListener('click', function () { toon(n); });
+    // Is de balk vol, dan start het volgende hoofdstuk.
+    tab.querySelector('.balk span').addEventListener('animationend', function () { toon(actief + 1); });
+  });
+  speler.addEventListener('click', function () { pauzeer(!hero.classList.contains('gepauzeerd')); });
+
+  // Buiten beeld staat alles stil.
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (items) {
+      hero.classList.toggle('buiten-beeld', !items[0].isIntersecting);
+    }).observe(hero);
+  }
+
+  if (HERO_VIDEO && video) {
+    video.src = HERO_VIDEO;
+    video.hidden = false;
+    hero.querySelector('.scene').setAttribute('hidden', '');
+    video.play().catch(function () {});
+  }
+
+  // Op een telefoon zoomt de scene in op de bus.
+  var scene = hero.querySelector('.scene');
+  var smal = window.matchMedia('(max-width: 599px)');
+  function kader() { scene.setAttribute('viewBox', smal.matches ? '700 250 900 650' : '0 0 1600 900'); }
+  if (smal.addEventListener) smal.addEventListener('change', kader);
+  kader();
+
+  toon(0);
+})();
+</script>
+</body>
+</html>
